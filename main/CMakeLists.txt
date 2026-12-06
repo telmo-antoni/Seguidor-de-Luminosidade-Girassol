@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "io.c"
+        "controle.c"
+        "wifi.c"
+        "mqtt.c"
+        "dns_server.c"
+        "webserver.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        driver
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_adc
+        mqtt
+        esp_http_server
+        lwip
+)

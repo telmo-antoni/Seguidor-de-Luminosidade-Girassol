@@ -83,4 +83,6 @@ Antes de usar, altere a senha de exemplo do ponto de acesso em `main/config_proj
 
 [Baixar código-fonte completo (ZIP)](https://github.com/telmo-antoni/Seguidor-de-Luminosidade-Girassol/archive/refs/heads/main.zip)
 
-[Esquemático elétrico reconstruído e instruções](Hardware/Esquematico.md)
+[Esquemático elétrico reconstruído](Hardware/Esquematico.md)
+
+![Esquemático](Hardware/Esquematico.svg)
